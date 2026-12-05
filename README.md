@@ -67,8 +67,7 @@ A desktop point-of-sale and inventory system using FEFO (First-Expired, First-Ou
 
 ## Connect
 
-- LinkedIn: [YOUR-LINKEDIN-URL]
-- Email: your.email@example.com
+- LinkedIn: [https://www.linkedin.com/in/kavith-nirmal/]
 
 ---
 
