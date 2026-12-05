@@ -1,6 +1,6 @@
 # Kavith Nirmal
 
-**Banking Operations Professional · Aspiring Business Analyst · BIT Undergraduate, University of Moratuwa**
+**Banking Professional · BIT Undergraduate, University of Moratuwa · Focused on banking technology, data & digital services**
 
 Colombo, Sri Lanka
 
@@ -10,31 +10,7 @@ Colombo, Sri Lanka
 
 Working in banking customer operations has shown me how process bottlenecks, unclear workflows, and manual tracking affect both customers and the teams who serve them. I am building the technical and analytical skills to address those problems at the source: well-defined requirements, clean data models, and practical software.
 
-I am currently reading for a Bachelor of Information Technology (BIT) at the University of Moratuwa, with a career focus on an internal Business Analyst role. My aim is to bridge frontline banking operations with software systems, relational databases, and management reporting.
-
-## Professional Experience
-
-**Customer Care Agent, Banking Sector | DFCC Bank**
-
-- Manage customer service workflows and resolve customer issues in a regulated, service-driven environment.
-- Identify operational bottlenecks and recurring pain points from frontline interactions.
-- Contribute to automating internal KPI and incentive tracking.
-
-## Analytical Approach
-
-- **Start with the problem.** Clarify who is affected, what is slowing them down, and what success looks like before choosing a solution.
-- **Define the measures.** Translate operations into KPIs and data that can be tracked, compared, and reported.
-- **Model the workflow.** Map processes and data flows so requirements are explicit and testable.
-- **Document clearly.** Technical writing is part of delivery, not an afterthought.
-
-## Education & Training
-
-| Programme | Institution | Status |
-|---|---|---|
-| Bachelor of Information Technology (BIT) | University of Moratuwa | In progress. Diploma milestone expected December 2026 |
-| CCNA 200-301 Training | Networking fundamentals | Completed 2024 |
-
-**Completed coursework:** Databases · Web Programming · System & Design Paradigms · Visual Applications (C#) · Technical Writing · ICD Project
+I am currently reading for a Bachelor of Information Technology (BIT) at the University of Moratuwa. I work on the frontline of banking customer service experience, I see first-hand where service works well and where systems get in the way. I focus on improving the customer experience, and I am developing my skills in software systems, databases, and data analysis to help develop better banking technology.
 
 ## Core Competencies
 
@@ -44,6 +20,24 @@ I am currently reading for a Bachelor of Information Technology (BIT) at the Uni
 | **Databases & Data** | SQL (SQLite, MySQL) · Normalization · Joins and aggregations |
 | **Programming** | Python · C# · HTML5 · CSS3 · JavaScript |
 | **BI & Analytics** *(foundational / working knowledge)* | Power BI · Tableau · Google Looker Studio · Excel data tracking |
+
+## Professional Experience
+
+**Customer Service Experience, Banking Sector**
+
+- Deliver end-to-end service for a diverse customer base, removing language barriers in every interaction.
+- Support customers across **bank digital channels**, helping establish a smooth, consistent service experience from first contact to resolution.
+- Turn complex customer inquiries into clear, actionable solutions, with a strong focus on **First Time Resolution**.
+- Work in a fast-paced contact centre, balancing high call volumes with accurate data entry and thorough follow-up.
+- Serve high-priority customers in a bilingual environment, providing prioritised, accurate, and personalised support.
+- Monitor card transactions in real time using VISA and MASTERCARD fraud detection systems, helping identify suspicious activity and safeguard customer assets.
+- Identify recurring pain points and operational bottlenecks from frontline interactions, and contribute to improving internal tracking processes.
+
+## Education & Training
+
+| Programme | Institution | Status |
+|---|---|---|
+| Bachelor of Information Technology (BIT) @ University of Moratuwa | In progress. Diploma milestone expected December 2026 |
 
 ## Featured Projects
 
@@ -63,12 +57,5 @@ A desktop point-of-sale and inventory system using FEFO (First-Expired, First-Ou
 
 - Completing the BIT Diploma milestone (expected December 2026)
 - Building a portfolio of business-focused, well-documented projects
-- Open to internal Business Analyst opportunities, and to broader software and data roles
+- Open to Business Analyst and Digital Banking opportunities, as well as broader software and data roles
 
-## Connect
-
-- LinkedIn: [https://www.linkedin.com/in/kavith-nirmal/]
-
----
-
-*Projects shown here are independent, use simulated data, and contain no employer systems, data, or credentials.*
