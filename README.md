@@ -1,61 +1,49 @@
 # Kavith Nirmal
 
-**Banking Professional · BIT Undergraduate, University of Moratuwa · Focused on banking technology, data & digital services**
+**BIT Undergraduate · University of Moratuwa** · Colombo, Sri Lanka  
+`Systems & Data Design` · `Backend Logic` · `Workflow Software`
 
-Colombo, Sri Lanka
+I build software focused on **operational clarity and data integrity**—turning error-prone manual workflows into structured systems with traceable databases and clean interfaces. Currently reading for a **Bachelor of Information Technology (BIT)** at the **University of Moratuwa** (Diploma milestone expected January 2027).
 
 ---
 
-## About
+## Featured Builds
 
-Working in banking customer operations has shown me how process bottlenecks, unclear workflows, and manual tracking affect both customers and the teams who serve them. I am building the technical and analytical skills to address those problems at the source: well-defined requirements, clean data models, and practical software.
+### 1. [FefoRx — Offline Pharmacy Billing & Batch Inventory Engine](https://github.com/YOUR-USERNAME/pharmacy-pos-inventory)
+`Python 3` · `Tkinter` · `SQLite (Three-Tier Offline Architecture)`
 
-I am currently reading for a Bachelor of Information Technology (BIT) at the University of Moratuwa. I work on the frontline of banking customer service experience, I see first-hand where service works well and where systems get in the way. I focus on improving the customer experience, and I am developing my skills in software systems, databases, and data analysis to help develop better banking technology.
+An offline point-of-sale and inventory system built to eliminate manual ledger errors and silent medicine expiration in independent pharmacies.
 
-## Core Competencies
+- **FEFO Allocation Logic:** Automatically selects stock using **First Expiring, First Out (FEFO)** rules at checkout, paired with color-coded expiry and low-stock thresholds.
+- **3NF Schema & Audit Traceability:** Normalized relational database linking every receipt line item back to its exact source batch.
+- **Atomic Transactions:** Wraps invoice creation and stock deductions inside single SQLite `COMMIT` / `ROLLBACK` transactions so a sale is never partially recorded.
+- **System Artifacts:** Backed by 5 functional and 4 non-functional specifications, flowcharts, pseudocode, an Entity-Relationship Diagram (ERD), and daily CSV exports.
 
-| Area | Focus |
-|---|---|
-| **Business Analysis** | Requirement gathering · Process and workflow mapping · KPI definition · Technical documentation |
-| **Databases & Data** | SQL (SQLite, MySQL) · Normalization · Joins and aggregations |
-| **Programming** | Python · C# · HTML5 · CSS3 · JavaScript |
-| **BI & Analytics** *(foundational / working knowledge)* | Power BI · Tableau · Google Looker Studio · Excel data tracking |
+---
 
-## Professional Experience
+### 2. [Self-Service Customer Kiosk & Branch Operations Suite](https://github.com/YOUR-USERNAME/bank-branch-queue-dashboard) *(In Development)*
+`JavaScript (ES6)` · `HTML5` · `CSS3` · `REST APIs (SMS, CRM)` · `Responsive Touch UI`
 
-**Customer Service Experience, Banking Sector**
+A multi-language self-service kiosk and operational visibility system designed to reduce counter congestion and give branch managers real-time staffing insight.
 
-- Deliver end-to-end service for a diverse customer base, removing language barriers in every interaction.
-- Support customers across **bank digital channels**, helping establish a smooth, consistent service experience from first contact to resolution.
-- Turn complex customer inquiries into clear, actionable solutions, with a strong focus on **First Time Resolution**.
-- Work in a fast-paced contact centre, balancing high call volumes with accurate data entry and thorough follow-up.
-- Serve high-priority customers in a bilingual environment, providing prioritised, accurate, and personalised support.
-- Monitor card transactions in real time using VISA and MASTERCARD fraud detection systems, helping identify suspicious activity and safeguard customer assets.
-- Identify recurring pain points and operational bottlenecks from frontline interactions, and contribute to improving internal tracking processes.
+- **Guided Decision Flows:** Dynamic, multi-language question routing matched to service requests, complaints, balance inquiries, and agent escalations with real-time SMS queue updates.
+- **Supervisor Telemetry:** Branch-level and management dashboard views tracking queue volume, counter utilization, and staff break/allocation metrics.
+- **Integration Boundaries:** Designed around configurable REST API endpoints to connect customer profiles, digital channels, and internal ticketing systems, with authentication and data-protection requirements defined upfront.
 
-## Education & Training
+---
 
-| Programme | Institution | Status |
-|---|---|---|
-| Bachelor of Information Technology (BIT) @ University of Moratuwa | In progress. Diploma milestone expected December 2026 |
+## Technical Toolkit
 
-## Featured Projects
+- **Languages:** Python · Java · C# · JavaScript (ES6) · SQL · HTML5 · CSS3
+- **Databases & Integrity:** SQLite · MySQL · 3NF Normalization · Atomic Transactions · ERD Modeling
+- **Systems & Analysis:** Requirements Engineering · Workflow & Process Mapping · REST API Integration Design · UAT & System Testing
+- **Analytics & BI** *(foundational)*: Power BI · Tableau · Google Looker Studio
+- **Tooling:** Git · GitHub
 
-### [Bank Branch Queue & Workforce Management Dashboard](https://github.com/YOUR-USERNAME/bank-branch-queue-dashboard) *(Prototype)*
+---
 
-An interactive branch kiosk and supervisor dashboard prototype covering language selection, queue ticketing, complaint logging, balance inquiry flows, and counter and break allocation metrics.
-**Focus:** queue visibility, workforce allocation, service workflow design
-**Built with:** HTML5 · CSS3 · JavaScript
+## Education & Recognition
 
-### [Pharmacy POS & Inventory Management System](https://github.com/YOUR-USERNAME/pharmacy-pos-inventory)
-
-A desktop point-of-sale and inventory system using FEFO (First-Expired, First-Out) batch tracking to reduce medicine expiry waste, with low-stock alerts, a normalized SQLite schema, and full technical documentation.
-**Focus:** inventory control, relational data modelling, documentation
-**Built with:** Python · Tkinter · SQLite
-
-## Currently
-
-- Completing the BIT Diploma milestone (expected December 2026)
-- Building a portfolio of business-focused, well-documented projects
-- Open to Business Analyst and Digital Banking opportunities, as well as broader software and data roles
-
+- **Bachelor of Information Technology (BIT), External** — University of Moratuwa *(In progress · Diploma milestone: Jan 2027)*
+- **Merit Award, Code Fest (Mobile App Development)** — SLIIT *(2019)*
+- **Merit Award, Young Computer Scientist Competition** — University of Colombo *(2018)*
