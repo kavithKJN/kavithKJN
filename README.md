@@ -3,13 +3,24 @@
 **BIT Undergraduate · University of Moratuwa** · Colombo, Sri Lanka  
 `Systems & Data Design` · `Backend Logic` · `Workflow Software`
 
-I build software focused on **operational clarity and data integrity**—turning error-prone manual workflows into structured systems with traceable databases and clean interfaces. Currently reading for a **Bachelor of Information Technology (BIT)** at the **University of Moratuwa** (Diploma milestone expected January 2027).
+I build software focused on **operational clarity and data integrity**—turning error-prone manual workflows into structured systems with traceable databases and clean interfaces. Currently reading for a **Bachelor of Information Technology (BIT)** at the **University of Moratuwa**.
 
 ---
 
 ## Featured Builds
 
-### 1. [FefoRx — Offline Pharmacy Billing & Batch Inventory Engine](https://github.com/YOUR-USERNAME/pharmacy-pos-inventory)
+### 1. [Self-Service Customer Kiosk & Branch Operations Suite] *(In Development)*
+`JavaScript (ES6)` · `HTML5` · `CSS3` · `REST APIs (SMS, CRM)` · `Responsive Touch UI`
+
+A multi-language self-service kiosk and operational visibility system designed to reduce counter congestion and give branch managers real-time staffing insight.
+
+- **Guided Decision Flows:** Dynamic, multi-language question routing matched to service requests, complaints, balance inquiries, and agent escalations with real-time SMS queue updates.
+- **Supervisor Telemetry:** Branch-level and management dashboard views tracking queue volume, counter utilization, and staff break/allocation metrics.
+- **Integration Boundaries:** Designed around configurable REST API endpoints to connect customer profiles, digital channels, and internal ticketing systems, with authentication and data-protection requirements defined upfront.
+
+---
+
+### 2. [FefoRx — Offline Pharmacy Billing & Batch Inventory Engine]
 `Python 3` · `Tkinter` · `SQLite (Three-Tier Offline Architecture)`
 
 An offline point-of-sale and inventory system built to eliminate manual ledger errors and silent medicine expiration in independent pharmacies.
@@ -21,20 +32,9 @@ An offline point-of-sale and inventory system built to eliminate manual ledger e
 
 ---
 
-### 2. [Self-Service Customer Kiosk & Branch Operations Suite](https://github.com/YOUR-USERNAME/bank-branch-queue-dashboard) *(In Development)*
-`JavaScript (ES6)` · `HTML5` · `CSS3` · `REST APIs (SMS, CRM)` · `Responsive Touch UI`
-
-A multi-language self-service kiosk and operational visibility system designed to reduce counter congestion and give branch managers real-time staffing insight.
-
-- **Guided Decision Flows:** Dynamic, multi-language question routing matched to service requests, complaints, balance inquiries, and agent escalations with real-time SMS queue updates.
-- **Supervisor Telemetry:** Branch-level and management dashboard views tracking queue volume, counter utilization, and staff break/allocation metrics.
-- **Integration Boundaries:** Designed around configurable REST API endpoints to connect customer profiles, digital channels, and internal ticketing systems, with authentication and data-protection requirements defined upfront.
-
----
-
 ## Technical Toolkit
 
-- **Languages:** Python · Java · C# · JavaScript (ES6) · SQL · HTML5 · CSS3
+- **Languages:** Python · Java · SQL · C# · JavaScript (ES6) · HTML5 · CSS3
 - **Databases & Integrity:** SQLite · MySQL · 3NF Normalization · Atomic Transactions · ERD Modeling
 - **Systems & Analysis:** Requirements Engineering · Workflow & Process Mapping · REST API Integration Design · UAT & System Testing
 - **Analytics & BI** *(foundational)*: Power BI · Tableau · Google Looker Studio
@@ -44,6 +44,6 @@ A multi-language self-service kiosk and operational visibility system designed t
 
 ## Education & Recognition
 
-- **Bachelor of Information Technology (BIT), External** — University of Moratuwa *(In progress · Diploma milestone: Jan 2027)*
+- **Bachelor of Information Technology (BIT), External** — University of Moratuwa *(Degree : Expected in 2028)*
 - **Merit Award, Code Fest (Mobile App Development)** — SLIIT *(2019)*
 - **Merit Award, Young Computer Scientist Competition** — University of Colombo *(2018)*
